@@ -3,7 +3,7 @@ title: One YAML file for my resume and this site
 date: 2026-11-03
 summary: How a Typst resume and an Astro site came to share one data file, and the missing tildes that turned up along the way.
 tags: [typst, astro]
-pinned: true
+pinned: false
 draft: true
 ---
 
